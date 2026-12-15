@@ -14,7 +14,6 @@ class TextReplacer:
             key.lower(): value
             for key, value in replacements.items()
         }
-        print(f"{self.replacements=}")
         self.pattern = re.compile(
             r"\b"
             + f"(?:{'|'.join(re.escape(key) for key in sorted(self.replacements, key=len, reverse=True))})"
