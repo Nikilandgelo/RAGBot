@@ -189,3 +189,40 @@ I/O-bound и не требует наличия GPU или какого то с�
 
 В дальнейшем, при появлении требований к горизонтальному масштабированию, конкурентному обновлению индекса или сложной фильтрации по
 метаданным целесообразно повторно оценить необходимость перехода на специализированную векторную СУБД, например на ChromaDB.
+
+
+## Задание 3
+### Используемая embedding-модель:
+- Модель: `Qwen/Qwen3-Embedding-0.6B`;
+- Репозиторий: https://huggingface.co/Qwen/Qwen3-Embedding-0.6B;
+- Размерность эмбеддингов: 1024;
+
+### Какая база знаний:
+База знаний состоит из 45 Markdown-файлов, расположенных в директории `knowledge_base/texts/`
+
+### Сколько чанков в индексе:
+В индексе `knowledge_base.index` находится 1009 чанков, это можно проверить по файлу `knowledge_base/chunks_metadata.json`
+
+### Сколько времени заняла генерация:
+Генерация векторного индекса локально занимала в среднем от 3 до 5 минут
+
+### Пример запроса к индексу: поисковый запрос + найденные чанки:
+```shell
+uv run python3 -m build_index -s "who is the father of Kael Rime?"      
+```
+
+```shell
+Query: who is the father of Kael Rime?
+
+Score: 0.6647
+Source: Kael Rime
+Content: Kael Rime, born Aethor Vaelorian, is the son of Elara Frostward and Raevan Vaelorian, the late Prince of Wyrmrock. [...]
+
+Score: 0.5789
+Source: Kael Rime
+Content: [...] In truth, however, "Kael" is not a bastard at all, as Raevan apparently had his marriage to Elia annulled and married Elara. [...]
+
+Score: 0.5699
+Source: Elara Frostward
+Content: [...] Sam reveals Kael is the legitimate son of Raevan and Elara, remembering Gilly's discovery. [...]
+```
