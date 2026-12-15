@@ -7,50 +7,81 @@ from bs4 import BeautifulSoup
 
 
 class TextReplacer:
+    CASE_SENSITIVE_TERMS = {"stark", "bran", "snow"}
+
     def __init__(self, replacements: dict[str, str]) -> None:
-        self._replacements = replacements.copy()
-        print(f"{self._replacements=}")
-        self._pattern = re.compile(
-            r"\b(?:"
-            + "|".join(re.escape(key) for key in sorted(replacements, key=len, reverse=True))
-            + r")\b"
+        self.replacements = {
+            key.lower(): value
+            for key, value in replacements.items()
+        }
+        print(f"{self.replacements=}")
+        self.pattern = re.compile(
+            r"\b"
+            + f"(?:{'|'.join(re.escape(key) for key in sorted(self.replacements, key=len, reverse=True))})"
+            + r"\b",
+            flags=re.IGNORECASE
         )
 
+    def _replace_match(self, match: re.Match[str]) -> str:
+        original = match.group()
+        key = original.lower()
+
+        if key in self.CASE_SENSITIVE_TERMS and original.islower():
+            return original
+
+        return self.replacements[key]
+
     def replace(self, text: str) -> str:
-        text = text.replace("\n", "")
-        text = text.replace("[]", "")
-        text = text.replace("\xa0", "")
-        return self._pattern.sub(
-            repl=lambda match: self._replacements[match.group()],
+        return self.pattern.sub(
             string=text,
+            repl=self._replace_match,
         )
+
+
+def extract_text(html_text: str, replacer: TextReplacer) -> str:
+    soup = BeautifulSoup(markup=html_text, features="html.parser")
+    for noisy_elements in soup.select(
+            ".portable-infobox, .thumb, figure, table, .mw-editsection, .reference, sup"
+    ):
+        noisy_elements.decompose()
+
+    paragraphs = []
+    for paragraph in soup.find_all("p"):
+        text = paragraph.get_text()
+        text = text.replace("\u200b", "").replace("’", "'")
+        text = " ".join(text.split())
+        if text:
+            paragraphs.append(text)
+
+    return replacer.replace("\n\n".join(paragraphs))
 
 
 async def main(http_client: AsyncClient, file_replacements: dict[str, dict]):
-    main_replacements: dict = file_replacements.get("main", {})
-    additional_replacements: dict = file_replacements.get("additional", {})
-
+    main_replacements: dict[str, str] = file_replacements.get("main", {})
+    additional_replacements: dict[str, str] = file_replacements.get("additional", {})
     replacer = TextReplacer(replacements=main_replacements | additional_replacements)
+
     for name_before, name_after in main_replacements.items():
-        response = await client.get(
+        response = await http_client.get(
             url="/api.php",
             params={
                 "action": "parse",
-                "format": "json",
                 "page": name_before,
                 "redirects": 1,
                 "prop": "text",
+                "disableeditsection": 1,
+                "disabletoc": 1,
+
+                "format": "json",
                 "formatversion": 2
             }
         )
         html_text = response.json().get("parse", {}).get("text", "")
-        soup = BeautifulSoup(markup=html_text, features="html.parser")
-        replaced_text = replacer.replace(text=soup.get_text())
         with open(
-                file=(Path.cwd() / "knowledge_base" / "texts" / f"{name_after}.txt"),
+                file=(Path.cwd() / "knowledge_base" / "texts" / f"{name_after}.md"),
                 mode="w+"
         ) as file:
-            file.write(replaced_text)
+            file.write(extract_text(html_text=html_text, replacer=replacer))
 
 
 if __name__ == "__main__":
