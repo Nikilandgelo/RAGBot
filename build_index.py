@@ -52,7 +52,7 @@ class IndexGenerator:
 
     @classmethod
     def generate_chunks_metadata(cls, chunks: list[Document]) -> None:
-        (Path().cwd() / "knowledge_base" / "chunks_metadata.json").write_text(
+        (Path().cwd() / "src" / "ragbot" / "chunks_metadata.json").write_text(
             data=json.dumps(
                 [chunk.model_dump() for chunk in chunks],
                 ensure_ascii=False,
