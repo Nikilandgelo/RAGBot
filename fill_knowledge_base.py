@@ -78,9 +78,10 @@ async def main(http_client: AsyncClient, file_replacements: dict[str, dict]):
         html_text = response.json().get("parse", {}).get("text", "")
         with open(
                 file=(Path.cwd() / "knowledge_base" / "texts" / f"{name_after}.md"),
-                mode="w+"
+                mode="w"
         ) as file:
-            file.write(extract_text(html_text=html_text, replacer=replacer))
+            new_text: str = extract_text(html_text=html_text, replacer=replacer)
+            file.write(new_text)
 
 
 if __name__ == "__main__":
@@ -91,8 +92,10 @@ if __name__ == "__main__":
     file_replacements = {}
 
     for path in (Path.cwd() / "knowledge_base").iterdir():
-        if path.suffix == ".json":
-            with path.open() as file:
-                file_replacements = json.load(file)
+        if not path.name == "terms_map.json":
+            continue
+
+        with path.open() as file:
+            file_replacements = json.load(file)
 
     asyncio.run(main(http_client=client, file_replacements=file_replacements))

@@ -44,7 +44,7 @@ class IndexGenerator:
             chunk_overlap=64,
             add_start_index=True
         )
-        chunks = text_splitter.split_documents(documents=documents)
+        chunks: list[Document] = text_splitter.split_documents(documents=documents)
         for index, chunk in enumerate(chunks):
             chunk.metadata["chunk_id"] = index
 
@@ -74,9 +74,9 @@ class IndexGenerator:
 
     @classmethod
     def run(cls):
-        generated_chunks = cls.generate_chunks()
+        generated_chunks: list[Document] = cls.generate_chunks()
         cls.generate_chunks_metadata(chunks=generated_chunks)
-        embeddings = cls.generate_embeddings(chunks=generated_chunks)
+        embeddings: list[list[float | int]] = cls.generate_embeddings(chunks=generated_chunks)
         cls.save_to_faiss(embeddings=embeddings)
 
 
@@ -104,9 +104,10 @@ class IndexSearcher:
         return scores, indices
 
     def run(self):
-        chunks = self.load_chunks()
-        scores, indices = self.get_matches()
         print(f"\nQuery: {self.query}")
+        chunks = self.load_chunks()
+
+        scores, indices = self.get_matches()
         for score, idx in zip(scores[0], indices[0]):
             if idx == -1:
                 continue
