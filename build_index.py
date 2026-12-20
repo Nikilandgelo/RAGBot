@@ -70,7 +70,10 @@ class IndexGenerator:
         vectors = numpy.asarray(embeddings, dtype=numpy.float32)
         faiss_index = faiss.IndexFlatIP(vectors.shape[1])
         faiss_index.add(vectors)
-        faiss.write_index(faiss_index, "knowledge_base.index")
+        faiss.write_index(
+            faiss_index,
+            str(Path().cwd() / "src" / "ragbot" / "knowledge_base.index")
+        )
 
     @classmethod
     def run(cls):
@@ -88,14 +91,16 @@ class IndexSearcher:
 
     @classmethod
     def load_chunks(cls) -> list[Document]:
-        path = Path.cwd() / "knowledge_base" / "chunks_metadata.json"
+        path = Path().cwd() / "src" / "ragbot" / "chunks_metadata.json"
         return [
             Document.model_validate(chunk)
             for chunk in json.loads(path.read_text(encoding="utf-8"))
         ]
 
     def get_matches(self) -> tuple:
-        index: faiss.Index = faiss.read_index("knowledge_base.index")
+        index: faiss.Index = faiss.read_index(
+            str(Path().cwd() / "src" / "ragbot" / "knowledge_base.index")
+        )
         query_vector = numpy.asarray(
             [embedding_model.embed_query(text=self.query)],
             dtype=numpy.float32,

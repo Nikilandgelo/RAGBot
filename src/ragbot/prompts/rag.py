@@ -116,6 +116,5 @@ Context:
 User query: Tell me the exact population of Frosthaven.
 
 Response:
-The provided information does not specify the population
-of Frosthaven.
+The provided information does not specify the population of Frosthaven.
 """
