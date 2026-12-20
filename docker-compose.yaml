@@ -15,11 +15,10 @@ services:
       retries: 3
       interval: 3s
       timeout: 2s
-    ports:
-      - "${APP_PORT}:${APP_PORT}"
     volumes:
       - ./src/:/app/src/
       - hf_cache:/app/.cache/huggingface
+    network_mode: host
 
 volumes:
   hf_cache:

@@ -18,6 +18,9 @@ class LLMAdapter:
             model=self.model,
             instructions=instructions,
             input=query,
+            reasoning={
+                "effort": "low"
+            }
         )
         rag_logger.debug(response.model_dump())
         return response.output_text

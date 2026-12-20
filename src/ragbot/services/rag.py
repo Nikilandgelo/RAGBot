@@ -2,9 +2,9 @@ from pathlib import Path
 from dataclasses import asdict
 import json
 
-from ragbot.entities.dto import RAGChunk
+from ragbot.entities.dto import RAGChunk, SafeguardDecision
 from ragbot.logger import rag_logger
-from ragbot.adapters import llm_adapter
+from ragbot.adapters import llm_adapter, safeguard_llm_adapter
 from ragbot.prompts import RAG_INSTRUCTIONS_WITH_COT, FEW_SHOT_EXAMPLES
 
 from langchain_core.documents import Document
@@ -69,6 +69,9 @@ class RAGService:
             f"{json.dumps(obj=chunks, ensure_ascii=False)}"
             f"\nUser query: {query}"
         )
+        decision: SafeguardDecision = await safeguard_llm_adapter.check(query=llm_query)
+        if decision.violation == 1:
+            return "Can't answer on this bad query!"
 
         response = await llm_adapter.call(
             query=llm_query,
