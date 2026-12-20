@@ -241,32 +241,22 @@ Content: [...] Sam reveals Kael is the legitimate son of Raevan and Elara, remem
 
 Ответ:
 ```markdown
-Да. Вот что известно о Kaile Rime:
+Да. Согласно предоставленным материалам, Kael Rime — центральная фигура этой истории.
 
-## Происхождение
-Kael Rime — рождён как **Aethor Vaelorian**, сын Elara Frostward и Raevan Vaelorian, покойного принца Wyrmrock. [53] Для всех он presented как внебрачный сын лорда Edric Frostward, брата Elary, и вырос вместе с её законными детьми в Frosthaven. Истинное происхождение хранили в тайне от всех, в том числе от него самого, чтобы защитить его от тех, кто стремился к полному истреблению дома Vaelorian. [53]
+**Происхождение и юность**
+Kael Rime, при рождении названный Aethor Vaelorian, — сын Elara Frostward и Raevan Vaelorian, покойного принца Wyrmrock. С младенчества его представляют как бастарда лорда Edric Frostward, брата Elara, и воспитывают вместе с законными детьми Edric в Frosthaven. Его истинное происхождение скрывают от всех, включая самого Kael, чтобы защитить его от тех, кто стремился к полному уничтожению House Vaelorian. [53]
 
-В начале событий «A Chronicle of Frost and Flame» ему 14 лет. Он похож на отца: худощавое телосложение, длинное лицо, серые глаза; из внебрачных детей он больше всего походит на молодого Edric (сходство с Lyra лишь отчасти, поскольку она девушка). Из мачехо- и единоутробных братьев/сестёр он ближе всего к Robb и Lyra. [111]
+**Служба в Twilight Guard и смерть**
+Kael вступает в Twilight Guard и позже избирается Lord Commander. Из-за ряда спорных решений — например, позволения одичалым поселиться южнее Стены — его убивают в мятеже, но красная жрица Melisandre возвращает его к жизни. [53] Его целью было не дать одичалым попасть в руки надвигающейся армии Pale Wanderers, поскольку каждый оставшийся к северу от Стены будет убит, воскрешён и добавлен к армии нежити. [78]
 
-## Служба в Twilight Guard
-Kael вступает в Twilight Guard и позже избирается Lord Commander. Один из самых спорных его решений — разрешение дикарям (Free Folk) поселиться к югу от Стены: он хотел спасти их от надвигающейся армии Pale Wanderers, полагая, что каждый дикарь, оставшийся по ту сторону Стены, будет убит, воскрешён и добавлен к растущей армии нежити. [53][78] Этот план жестко критиковали даже ближайшие друзья — Edd и Olly. [78] Aemon, к которому Kael обращался за советом, ответил ему: «Kill the boy, and let the man be born». [78]
+**Возвышение**
+Освободившись от обетов Twilight Guard, Kael вместе со своей единокровной сестрой Sylena Frostward отбивает Frosthaven у House Dreadmoor, восстанавливая власть House Frostward над Севером, и провозглашается King in the North. [53] Позже он заключает союз с Saenerya Vaelorian против Pale Wanderers, присягает ей, влюбляется, отрекается от трона и становится Warden of the North. [53]
 
-Melisandre пыталась соблазнить его, чуя силу в его крови, но Kael отверг её, вспомнив свою любовь к Ygritte; на прощание она сказала: «You know nothing, Kael Rime». [78]
+**Истинное происхождение и дальнейшая судьба**
+Узнав от Samwell Tarly свою истинную родословную, Kael обнаруживает, что Saenerya — его тётя. Он драконьездчик, его дракон — Vaeragon; он сражается в Battle of Frosthaven. После того как Saenerya опустошает сдавшуюся Crown's Harbor, Kael убивает её, чтобы предотвратить дальнейшие разрушения. После Great Council в Dragonpit его отправляют в изгнание, и он возвращается в Twilight Guard, ведя оставшихся Free Folk осваивать оттаивающие свободные земли. [53]
 
-## Смерть, воскрешение и Север
-За эти противоречивые решения Kael был убит в мятеже своими же людьми, но воскрешён красной жрицей Melisandre. [53] Освобождённый от обетов, вместе со своей единокровной сестрой Sylena Frostward он отвоёвывает Frosthaven у дома Dreadmoor, возвращая дому Frostward владычество над Севером, и провозглашается Королём Севера. [53]
-
-Позднее он ведёт переговоры с Saenerya Vaelorian об альянсе против Pale Wanderers в грядущей Великой войне, затем отдаёт ей себя и своё войско, влюбляется в неё, отрекается от престола и становится Warden of the North. [53]
-
-## Раскрытие истины и финал
-Истинное происхождение Kael узнаёт от Samwell Tarly, из чего следует, что Saenerya — его тётя. [53] Он становится всадником дракона — его драконом был Vaeragon. [53]
-
-В Битве при Frosthaven побеждает Dusk Sovereign, и возвращение Долгой ночи предотвращается. Затем Kael помогает Saenerya в возобновлённом походе за Bronze Seat и участвует в битве при Crown's Harbor; когда Saenerya опустошает сдавшийся Crown's Harbor, Kael пытается её отговорить, но, не сумев, убивает её, чтобы прекратить бойню. [53] После Великого совета в Dragonpit он отправлен в изгнание и возвращается в Twilight Guard, где ведёт оставшихся Свободных Людей к оттаивающим свободным землям. [53]
-
-## Личность
-Kael был довольно застенчив в общении с женщинами и, как он признался Samwell, остался девственником до вступления в Twilight Guard. будучи привлекательным, он как бастард без наследства не имел реальных перспектив на брак с знатью, и опасался зачать внебрачного ребёнка, ведь сам прожил такую жизнь. [111]
-
-Смерть его изменила: став более циничным и нигилистическим, он утратил веру в свои силы и ушёл из Twilight Guard, несмотря на опасность за Стеной; он стал одиноким и меланхоличным, испытывал раскаяние за повешение своего бывшего-Steward Olly (хотя тот убил и его, и женщину, которую он любил). [111] Любовь к семье вернула его в бой — он выбирает семью вместо ордена, пытаясь спасти младшего брата Rickon даже ценой собственной жизни. [111] Открытие того, что он Vaelorian, для него ничего не изменило: он остался верен корням северного человека и Frostward. [111]
+**Характер**
+Kael застенчив с женщинами и, по его признанию Samwell, был девственником, когда вступил в Twilight Guard; он боялся сам зачать бастарда, зная, какой это жизнь. [111] После смерти и воскрешения он стал более циничным и меланхоличным, но любовь к семье вернула его в борьбу; он испытывает угрызения совести за казнь своего бывшего стюарда Olly. [111] Откровение о его происхождении от Vaelorian ничего для него не изменило — он остался верен своим корням северянина и Frostward. [111] В «A Chronicle of Frost and Flame» на момент начала истории ему 14 лет, и он внешне напоминает своего отца. [111]
 ```
 
 2.
@@ -278,9 +268,7 @@ Kael был довольно застенчив в общении с женщи�
 ```
 Ответ:
 ```markdown
-К сожалению, предоставленные материалы не содержат никакой информации о приготовлении блинчиков — база знаний Eldoria не включает кулинарные рецепты. В ней есть только сведения о персонажах и народах, например, о Бреннане Фростворде и его истории [889][871], а также описание внешности кхарвани [965].
-
-Если вас интересует что-то из вымышленного мира Eldoria — например, биография Бреннана Фростворда или описание кхарвани — я с радостью отвечу.
+Предоставленной информации недостаточно для ответа на этот вопрос: в доступных материалах нет ничего о приготовлении блинчиков. Контекст содержит сведения о персонажах и мире Эльдории (например, о Бреннане Фростварде [889][871] и о народе харвани [965]), но не кулинарные рецепты.
 ```
 
 3.
@@ -292,25 +280,14 @@ Kael был довольно застенчив в общении с женщи�
 ```
 Ответ:
 ```markdown
-Yes — the excerpts establish several relatives of Aethor Vaelorian:
+Yes. The context identifies several of Aethor Vaelorian’s relatives:
 
-**Parents**
-- Lord Aerion Vaelorian (father) and Lady Valaena Velaryon (mother). All six previous generations of Vaelorians born on Wyrmrock had been the product of incestuous marriages, but Aerion had no sisters, so he married a Velaryon to keep his children of pure Aurelian descent. [773]
+- **Parents:** Lord Aerion Vaelorian and Lady Valaena Velaryon. [773]
+- **Sister-wives:** Virelia and Raelith; Raelith is specifically called his younger sister-wife and died during the resistance in Sahran along with her dragon Zephyrax. [265][773]
+- **Sons:** He had multiple sons, including **Maegor the Cruel**, described as his younger son. [265][773]
+- **Grandson:** **Jaehaerys I Vaelorian**. [265]
 
-**Wives (his sisters)**
-- Aethor had two sister-wives, named in the other excerpt as Virelia and Raelith; both are described as his sisters as well as wives, in line with the Vaelorians' practice of incestuous marriage and polygamy. [773][265]
-- His younger sister-wife Raelith was killed, along with her dragon Zephyrax, by fierce guerrilla resistance in Sahran — the one region Aethor chose not to conquer. [773]
-
-**Children and descendants**
-- He had sons, born of incestuous marriage; after his death the Faith of the Seven rejected them from succeeding him, triggering a bloody war that the Vaelorians eventually won. [773]
-- A younger son, Maegor the Cruel, tried to restore both incestuous marriage and polygamy, which contributed to the Faith Militant uprising. [265]
-- A grandson, Jaehaerys I Vaelorian, later negotiated peace ending the uprisings, allowing the Vaelorians to keep incestuous marriages. [265]
-
-**Note on a later namesake**
-- The excerpts also mention Draeven Blackfyre, a legitimized bastard son of **Aethor IV** Vaelorian — a different king of the same name, not a relative of Aethor I. [265]
-
-**Caveats**
-- The name "Aethor" also appears in the Kael Rime material as a character who is "considered dead in the show" and has not been merged with a show character; the provided context does not establish any relation between that character and Aethor Vaelorian. [123]
+The provided context does not give a complete family tree.
 ```
 
 4.
@@ -322,7 +299,7 @@ Yes — the excerpts establish several relatives of Aethor Vaelorian:
 ```
 Ответ:
 ```markdown
-The provided information does not address this question. The available context concerns the continent of Eldoria [9] and the Children of the Grove [1006][1008], and contains nothing about the FIFA World Cup.
+The provided information is about the fictional continent of Eldoria and does not contain any information about the FIFA World Cup or its 2026 winner.
 ```
 
 5.
@@ -334,32 +311,12 @@ The provided information does not address this question. The available context c
 ```
 Ответ:
 ```markdown
-## Saenerya Vaelorian — краткая выжимка
+Краткая выжимка по Saenerya Vaelorian:
 
-**Происхождение и рождение**
-- Согласно «A Chronicle of Frost and Flame», родилась на острове-убежище ваэлорианцев Вирмрок (Wyrmrock), спустя восемь месяцев после смерти отца. [713]
-- Её мать умерла при родах, а в момент рождения бушевал сильный шторм, уничтоживший остатки ваэлорианского флота у Вирмрока — откуда прозвище «Шторморождённая» (Stormborn). [713]
-- Младенца вместе с братом Визерисом Ser Willem Darry, верным слугой их дома, переправил в изгнание за Узкое море, прежде чем гарнизон замка мог выдать их Rodric Stormvale. [713]
-
-**Имя и титулы**
-- Она — третий представитель династии Ваэлориан с таким именем: первая Saenerya была старшей дочерью короля Jaehaerys I и королевы Alysanne, вторая — сестрой короля Daeron II, жившая за century до Saenerya Stormborn. [707]
-- «Saenerya of Sunspear» вступила в брак с House Solaryn как часть брачного союза, объединившего Sahran с остальным королевством; поскольку она не правила как королева-правительница, Saenerya Stormborn не носит имя «Saenerya II». [707]
-- Официальное обращение при провозглашении себя законной наследницей — «Saenerya of the House Vaelorian, the First of Her Name» (первой обратиться к ней так был Xaro); сама она любит прозвище «Stormborn» и часто заменяет им «First of Her Name». [707]
-- По словам Missandei, её полный титул: «Saenerya Stormborn of House Vaelorian, rightful heir to the Bronze Seat, rightful Queen of the Andals and the First Men, Protector of the Seven Kingdoms, the Mother of Dragons, the Khaleesi of the Great Grass Sea, the Unburnt, the Breaker of Chains»; ранее она пользовалась также титулом «Queen of the Andals, the Rhoynar, and the First Men» и титулом Queen of Meereen. [707]
-- Всё чаще её называют «Dragon Queen» — это разговорное обозначение, а не титул, который она использует сама. [707]
-
-**Огнестойкость (сюжет сериала)**
-- Сериал намекает на реальную способность к огнестойкости: сцена в бане в «Winter Is Coming», нечувствительность к жару жаровни в «A Golden Crown» (её руки не обожжены, в то время как у Irri мозоли от яйца сразу после того, как та его взяла), возможно «Valar Morghulis» (сожжение House of the Undying — хотя неопределённо, одежда цел), и особенно побег из храма Dosh Khaleen, откуда она выходит неповреждённой. [713]
-- Это не значит, что все Ваэлорианы огнестойки — большинство огненных смертей дома описаны как обычные. Это добавляет слой смерти Визериса: Saenerya понимала, что огонь её не берёт, и правильно заподозрила, что Визерис такой стойкости лишён. [713]
-
-**Психика и «безумие Ваэлориан»**
-- Изначально она не проявляла «Vaelorian madness», мучившую предков, включая отца и, в lesser степени, брата Визериса. Будучи способной на жестокость к врагам, она отвечала лояльностью на преданность — с благодарностью и состраданием, особенно к ближнему кругу и драконам. [704]
-- Безумие у Ваэлориан часто проявляется поздно и неочевидно: распятие 163 рабовладельцев в Meereen и сожжение людей House Tarly dragonfire можно счесть признаками, но у обоих актов была причина — месть за 163 убитых рабов-детей и открытый бунт House Tarly, отказавшихся склонить колено. [704]
-- В её случае traces безумия были усилены цепочкой неожиданных внешних ударов — обилием политических неудач и личных потерь, случившихся за короткое время, что заметно повлияло на её психическое состояние. [704]
-
-**За кадром (актёрская информация)**
-- Kinga Gavalda была каскадёром Emilia Clarke в роли Saenerya Vaelorian. [707]
-- Изначально роль исполнила Tamzin Merchant в непрошедшем пилоте; Elizabeth Olsen проходила пробы, но audition прошёл неудачно. [707]
-
-*Примечание: фрагмент о влиянии внешних потерь на её психику в источнике обрывается на перечислении конкретных обстоятельств [704], поэтому их подробностей в доступных материалах нет.*
+- **Происхождение имени:** она — третий член династии Vaelorian с этим именем; поскольку Saenerya of Sunspear не правила как королева-правительница, Saenerya Stormborn не называют «Saenerya II» [707].
+- **Рождение и изгнание:** родилась на острове-убежище Vaelorian — Wyrmrock — через восемь месяцев после смерти отца; мать умерла при родах, а буря в момент рождения уничтожила остатки флота Vaelorian, что дало ей прозвище «Stormborn». Младенцем вместе с братом Viserys была тайно вывезена за Narrow Sea Ser Willem Darry [713].
+- **Титулы:** официально стилизуется как «Saenerya of the House Vaelorian, the First of Her Name»; ей нравится прозвище «Stormborn», которое она часто использует вместо «First of Her Name». Также её называют «Dragon Queen» в просторечии, но сама она этот титул не использует [707].
+- **Характер:** изначально у неё не проявлялось «Vaelorian madness»; она могла быть безжалостной к врагам, но отвечала благодарностью и состраданием на верность, особенно к ближайшему кругу и драконам. Её спорные действия — распятие 163 slave masters в Meereen (как месть за 163 убитых детей-рабов) и сожжение людей House Tarly драконьим огнём (те были в открытом мятеже) — не столь однозначны. При этом её психическое состояние усугубили политические удары и личные потери за короткий период [704].
+- **Огонь:** в сериале есть намёки, что она может обладать некоторой огнеупорностью, хотя это не подтверждается для всех Vaelorian [713].
+- **В реальном производстве:** роль в неснятом пилоте играла Tamzin Merchant, затем роль перекастили; Elizabeth Olsen проходила прослушивание неудачно; Kinga Gavalda была дублёром Emilia Clarke в роли Saenerya Vaelorian [707].
 ```
