@@ -13,4 +13,9 @@ class Settings(BaseSettings):
 
     HF_TOKEN: str
 
+    S3_BUCKET: str
+    S3_REGION: str
+    S3_ACCESS_KEY: str
+    S3_SECRET_KEY: str
+
 settings = Settings()

@@ -4,6 +4,7 @@ services:
   ragbot:
     build:
       context: .
+      dockerfile: bot.Dockerfile
     container_name: ragbot
     restart: unless-stopped
     environment:
@@ -19,6 +20,18 @@ services:
       - ./src/:/app/src/
       - hf_cache:/app/.cache/huggingface
     network_mode: host
+
+  worker-updater:
+    build:
+      context: .
+      dockerfile: worker.Dockerfile
+    container_name: worker-updater
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./worker-updater/:/app/worker-updater/
+      - ./knowledge_base/texts/:/app/docs/
 
 volumes:
   hf_cache:

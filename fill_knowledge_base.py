@@ -1,8 +1,9 @@
-from httpx import AsyncClient
+import asyncio
 import re
 from pathlib import Path
 import json
-import asyncio
+
+from httpx import AsyncClient
 from bs4 import BeautifulSoup
 
 

@@ -1,7 +1,9 @@
-from fastapi import APIRouter
 from ragbot.entities.payloads import LLMPayload
 from ragbot.services import rag_service
+
+from fastapi import APIRouter
 from fastapi.responses import PlainTextResponse
+
 
 llm_router = APIRouter()
 

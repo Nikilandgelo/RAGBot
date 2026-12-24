@@ -1,4 +1,3 @@
-from pathlib import Path
 from dataclasses import asdict
 import json
 
@@ -6,11 +5,10 @@ from ragbot.entities.dto import RAGChunk, SafeguardDecision
 from ragbot.logger import rag_logger
 from ragbot.adapters import llm_adapter, safeguard_llm_adapter
 from ragbot.prompts import RAG_INSTRUCTIONS_WITH_COT, FEW_SHOT_EXAMPLES
+from .s3_polling import s3_polling_manager
 
-from langchain_core.documents import Document
 from langchain_huggingface import HuggingFaceEmbeddings
 import numpy
-import faiss
 
 
 class RAGService:
@@ -26,36 +24,25 @@ class RAGService:
             },
             show_progress=True,
         )
-        self.metadata_chunks: list[Document] = self._load_chunks()
-        self.index:faiss.Index = faiss.read_index(
-            str(Path.cwd() / "ragbot" / "knowledge_base.index")
-        )
-
-    @classmethod
-    def _load_chunks(cls) -> list[Document]:
-        path = Path.cwd() / "ragbot" / "chunks_metadata.json"
-        return [
-            Document.model_validate(chunk)
-            for chunk in json.loads(path.read_text(encoding="utf-8"))
-        ]
 
     def _get_matches(self, query: str, number_of_matches: int = 3) -> tuple:
         query_vector = numpy.asarray(
             [self.embedding_model.embed_query(text=query)],
             dtype=numpy.float32,
         )
-        scores, indices = self.index.search(query_vector, number_of_matches)
+        scores, indices = s3_polling_manager.index.search(query_vector, number_of_matches)
+        rag_logger.debug({"scores": scores, "indices": indices})
         return scores, indices
 
     async def answer(self, query: str, number_of_matches: int = 3) -> str:
         chunks: list[dict] = []
 
         scores, indices = self._get_matches(query=query, number_of_matches=number_of_matches)
-        for score, idx in zip(scores[0], indices[0]):
-            if idx == -1:
+        for score, index in zip(scores[0], indices[0]):
+            if index == -1:
                 continue
 
-            chunk = self.metadata_chunks[idx]
+            chunk = s3_polling_manager.chunks[index]
             rag_chunk = asdict(RAGChunk(
                 source=f"{chunk.metadata['title']}.md",
                 content=chunk.page_content,

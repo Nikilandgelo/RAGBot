@@ -7,9 +7,9 @@ ENV PYTHONUNBUFFERED=1
 ENV PATH="/app/.venv/bin:$PATH"
 
 COPY ./uv.lock ./pyproject.toml ./README.md ./
-RUN uv sync --locked --no-install-project
+RUN uv sync --locked --no-install-project --extra worker-updater
 
-COPY ./src/ /app/src/
+COPY ./worker-updater/ /app/worker-updater/
 
-WORKDIR /app/src
-CMD python3 -m ragbot
+
+CMD python3 -m worker-updater

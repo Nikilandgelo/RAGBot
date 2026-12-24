@@ -1,0 +1,51 @@
+@startuml
+title Обновление базы знаний
+hide footbox
+
+
+control "APScheduler" as C
+participant "Worker" as W
+participant "Qwen3-Embedding\n0.6B" as E
+
+collections "knowledge_base/texts/\n→ /app/docs/" as D
+database "S3 Storage\nknowledge_base/" as S
+participant "RAGBot" as B
+collections "Логи на хосте\n./worker-updater/logs/*.log" as L
+
+loop Каждый час в :00 UTC
+    C -> W : update_index()
+    W -> S : Загрузить предыдущую версию, если есть
+    W -> D : Прочитать все *.md
+
+W -> W : RecursiveCharacterTextSplitter\nДо 512 токенов, перекрытие до 64\nСравнение по ID и тексту
+    alt Есть изменения
+        W -> W : Удалить устаревшие векторы из FAISS
+
+        opt Есть новые или изменённые чанки
+            W -> E : Тексты чанков
+            E --> W : Эмбеддинги
+            W -> W : Добавить векторы с ID
+        end
+
+        W -> S : PUT versions/{version}/knowledge_base.index
+        W -> S : PUT .latest_metadata.json\nКлюч индекса, SHA-256 и чанки
+
+        W -> L : Время завершения, размер, добавлено и удалено
+
+    else Без изменений
+        W -> L : Пропуск публикации
+    end
+end
+
+
+
+loop Независимый опрос ботом каждые 60 секунд
+    B -> S : HEAD метаданных, если ETag уже известен
+
+    opt Первая загрузка или новый ETag
+        B -> S : GET метаданных и индекса
+        B -> B : Проверить SHA-256\nОбновить FAISS и чанки в памяти
+    end
+end
+
+@enduml
