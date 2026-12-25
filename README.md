@@ -211,6 +211,10 @@ I/O-bound и не требует наличия GPU или какого то с�
 ```shell
 uv run python3 -m build_index -s "who is the father of Kael Rime?"      
 ```
+На MacOS между FAISS и PyTorch возникают проблемы, поэтому если команда выше не работает локально, можно исправить это через:
+```shell
+KMP_DUPLICATE_LIB_OK=TRUE OMP_NUM_THREADS=1 uv run python3 -m build_index -s "who is the father of Kael Rime?"
+```
 
 ```shell
 Query: who is the father of Kael Rime?
