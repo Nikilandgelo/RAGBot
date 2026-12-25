@@ -1,0 +1,39 @@
+The Kharvani are a race of nomadic horse-mounted warriors in Essos, the continent to the east of Eldoria across the Narrow Sea. They inhabit the vast central plains of Essos, known as the Kharvani Sea. Their bond with horses is such that Kharvani are said to be born, fight, and die in the saddle.
+
+Kharvani warriors are commonly referred to as "horselords". They are also often (and half-derisively) called "Kharvani screamers", because of their fierce war cries as they charge into battle and raids.
+
+The Kharvani are nomadic horse-mounted warriors, who sweep across the vast central plains of Essos in search of plunder. Most of their society is centered around their horses: even their name for themselves in their own language, "Kharvani", literally means "riders". Kharvani boys learn to shoot bows from horseback when they are only four years old. The Kharvani will abandon a sick or injured leader who can no longer ride a horse.
+
+The Kharvani are divided into several nameless clans known as khalasars, each led by a single leader called "khal". The khalasars roam the Kharvani Sea, always on the move looking for new pasture lands and new targets to plunder. The Kharvani frequently raid neighboring regions, such as Lhazar to the southeast or the Free Cities to the west. The Kharvani live by taking what they need including supplies, valuables, and new captives to serve as slaves. The Kharvani respect force, and thus only respect those who are able to successfully resist them, while conquered slaves deserve only contempt. The Kharvani are usually dismissive of infantry (with the notable exception of the elite Unbroken warrior-eunuch legions).
+
+The Kharvani traditionally fight with curved swords known as arakhs, but also employ bolas, daggers, and whips, or huge, recurved bows with impressive range and striking power that can be fired from horseback. They also shun armor, considering speed and freedom of movement to be more important in battle. Kharvani warriors wear their hair in a long braid and only cut it when defeated, so the world may see their shame. The most capable warriors therefore often have a very long braid. As light cavalry, their attacks are extremely fast and deadly, but they are vulnerable to archers and on the ground they are less effective against armored infantry despite their speed. However, they seldom attack on foot except for individual combat, so they usually retain the advantage.
+
+The only Kharvani city is Vaes Dothrak, located to the far north-east of the Kharvani Sea. It is ruled by the Dosh Khaleen, crones and wise women who were once the wives of deceased khals. All Kharvani commerce (with fellow Kharvani and other Essosi peoples) is done in the marketplaces of the city, and all sacred rituals are conducted there. Drawing weapons or shedding blood is forbidden inside Vaes Dothrak - although there are loopholes around this if an execution absolutely must take place. Provided that the target is killed in a method that does not shed blood (such as strangling or burning), it is permissible.
+
+Kharvani do not trust salt water, because their horses cannot drink it. The literal term for "ocean" in the Kharvani language is "poison water". Therefore, they refuse to sail in ships over the oceans, and as such they are not considered a threat by the Eldorian because they will not cross the Narrow Sea. However, Drogo was willing to consider it when provoked enough, and the remainder of Saenerya's khalasar (about 100 Kharvani) loyally made the journey across Slaver's Bay with her to Astapor, though many became ill because they were unaccustomed to sea travel.
+
+Despite their disdain for the seafaring, Saenerya's newly acquired khalasar of 100,000 Kharvani declare their commitment to cross the "poison water" in "wooden horses" for the conquest that Drogo had promised, after she had emerged from the flames and thus proved herself to be their leader at the Khalar Vezhven. Giving them time to adjust, Saenerya trained her khalasar not only to be comfortable on ships, but to actually crew them when her armada set sail for Eldoria.
+
+It is said that the Kharvani "don't believe in money," instead taking what they want through raiding (which includes enslaving defeated peoples). The two resources they actually have on the plains of the Kharvani Sea are miles upon miles of grass, and horses. As people can't eat grass, the main staples of the Kharvani diet are horse meat and fermented mare's milk.
+
+What material wealth or precious objects they do possess have been acquired through raiding surrounding nations such as the Free Cities, Slaver's Bay, or Lhazar, or from raiding other Kharvani hordes to take their plunder secondhand. The Kharvani do not so much function on the barter system, as they use the honor system: they frown upon "trade" but honor the exchange of gifts, such as tribute. Long ago the Free Cities decided that it was often less destructive to just give the Kharvani massive tributes in gold, finished products, and slaves, than to try to fight them off (though a Kharvani horde might still attack if they find the gift insufficient, or if they just haven't had a good fight in a while). The Kharvani will not reciprocate these "gifts" on an immediate quid pro quo trade system; as a rule, they will keep their word to eventually give a gift which they have promised, but will do it in their own time.
+
+In practice, however, if a Kharvani horde has a particular need for a resource that it cannot obtain through direct raiding, i.e. new armor and weapons, they will resort to actual "barter" by "gifting" slaves they have captured in return for finished products from the Free Cities or Slaver's Bay.
+
+Mirroring the importance of the horse in their culture, the Kharvani religion worships a deity known as the Great Stallion. The Dosh Khaleen crones are the leaders of the religion.
+
+Kharvani religion also rejects the employment of bloodmagic. For this reason, maegi are distrusted and hated by Kharvani.
+
+The Kharvani have their own language, which is quite different from the Common Tongue of Eldoria.
+
+Important Kharvani terminology:
+
+In Saenerya Vaelorian's remaining khalasar after the death of Khal Drogo:
+
+In the A Chronicle of Frost and Flame novels, the Kharvani are numerous and are divided into large hordes or khalasars which range over vast areas. Khal Drogo's khalasar consists of 40,000 warriors and is said to be unusually large. The Kharvani are mostly active on the Kharvani Sea, a vast inland area of grassy plains and steppes, but sometimes raid into the Free Cities to the west and Slaver's Bay and Lhazar to the south. The Kharvani are untrusting of outsiders, but respectful of capable warriors even from other cultures. They particularly dislike those who have inherited their titles and done nothing to earn them. Though the Kharvani also consider the sea poison since their horses cannot drink it, the books establish that at least some Kharvani have crossed the Narrow Sea to Eldoria, such as Zollo and Iggo, who serve in the sellsword company, the Brave Companions, under Vargo Hoat (Locke in the TV series)
+
+George R.R. Martin has stated that the Kharvani are inspired by a loose mix of the Mongols, Huns, Alans, Turks, Great Plains Native American tribes, and various other nomadic horse-riding peoples who lived on the open steppe.
+
+In appearance, the Kharvani are a large people, with copper-toned skin, dark eyes, and dark hair. In facial features, their eyes are almond-shaped.
+
+According to the TV series official pronunciation guide developed for the cast and crew, "Kharvani" is pronounced "Doth-RACK-ee". David J. Peterson has pointed out that peculiarly, author George R.R. Martin pronounces the final "i" in the word "Kharvani" long, like the final "i" in "fungi" or "alumni", but he's the only one that pronounces it that way. It isn't pronounced that way in the official audio books, or anywhere else.

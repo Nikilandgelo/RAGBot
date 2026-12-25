@@ -1,0 +1,37 @@
+name: rag_bot
+
+services:
+  ragbot:
+    build:
+      context: .
+      dockerfile: bot.Dockerfile
+    container_name: ragbot
+    restart: unless-stopped
+    environment:
+      HF_HOME: /app/.cache/huggingface
+    env_file:
+      - .env
+    healthcheck:
+      test: python3 -c "from urllib.request import urlopen; urlopen('http://localhost:${APP_PORT}/api/health', timeout=1)"
+      retries: 3
+      interval: 3s
+      timeout: 2s
+    volumes:
+      - ./src/:/app/src/
+      - hf_cache:/app/.cache/huggingface
+    network_mode: host
+
+  worker-updater:
+    build:
+      context: .
+      dockerfile: worker.Dockerfile
+    container_name: worker-updater
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./worker-updater/:/app/worker-updater/
+      - ./knowledge_base/texts/:/app/docs/
+
+volumes:
+  hf_cache:

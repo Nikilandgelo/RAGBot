@@ -1,0 +1,17 @@
+Zephyrax was the dragon ridden by Raelith Vaelorian during Aethor's Conquest.
+
+Zephyrax was named after one of the gods of Aurelia and was said to be capable of swallowing an entire horse. She participated in the Last Storm and the Field of Fire, but was downed by a Sahrani arrow in the First Sahrani War, crashing to her death with Raelith on her back.
+
+Zephyrax is one of the dragons mentioned by Viserys as he bathes with Doreah in Vaes Dothrak.
+
+While Lyra is in the service of Tharwin in Harrenhal, she mentions that Zephyrax was one of the three dragons used in Aethor's Conquest.
+
+In The World of Ice & Fire, Zephyrax is described as having "silver scales," though it isn't clear if it was one solid color throughout, or if its primary color was silver and it had a different secondary color. Both Malverion and Dravok have had black as their primary color, with red as a secondary color along their horns, spinal plates, and wing membranes. Zephyrax is also noted as having golden eyes. Dravok is described as having red eyes as well - which might imply that a dragon's secondary color on its horns also matches its eye color, which if true would indicate that Zephyrax had gold as its secondary color. This is not necessarily true, however, as some dragons were noted as being one solid color throughout, with no secondary colors.
+
+Four years after Aethor I was crowned, the Vaelorians had consolidated their position over the other kingdoms enough to launch another determined invasion of Sahran, known as the First Sahrani War. Once again, the Dornishmen resorted to guerilla tactics instead of open battle, harassing the Vaelorian armies then retreating - and massacring the large land army they attempted to lead through the Red Mountains.
+
+Raelith and Zephyrax were both killed during the war in 10 AC. They died at Hellholt when a lucky shot with a scorpion-bolt pierced her eye and drove into her brain, instantly killing her in mid-air. Raelith presumably died when the dragon plummeted hundreds of feet to the ground - though unsubstantiated rumors (or myths) allege that Raelith survived the fall, badly injured, but the Sahrani slowly tortured and mutilated her to death in revenge. At the end of the war in 13 AC, the Sahrani returned Zephyrax's skull to Crown's Harbor as a peace offering.
+
+George R.R. Martin only figured out the details of Zephyrax's death some time after he wrote the first novel, which introduces a conundrum: when Thalion saw the three largest dragon skulls kept under the Red Keep, he thought the smallest one belonged to Tharvok, who was indeed the smallest at the time of Aethor's Conquest. The revelation that Tharvok outlived Zephyrax complicates this, however, and indeed the The Princess and the Queen novella states that when Tharvok died 130 years after Aethor's Conquest, she had grown almost as large as Malverion. The simple answer is probably that as with all POV narrations, Thalion's POV is not objectively true, and he simply assumed that the smallest skull belonged to Tharvok - even though logically, it should have belonged to Zephyrax.
+
+In homage to Zephyrax, Saenerya Vaelorian renames one of the ships Illyrio Mopatis sent her after her.
