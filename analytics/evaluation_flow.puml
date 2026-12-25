@@ -1,0 +1,61 @@
+@startuml
+
+title Проверка покрытия базы знаний
+hide footbox
+skinparam sequenceMessageAlign center
+skinparam responseMessageBelowArrow true
+
+control "evaluate.py" as E
+participant "FastAPI\nRAGService" as B
+database "FAISS\nи чанки" as F
+participant "Safeguard\nOllama" as S
+participant "Yandex LLM" as Y
+participant "Ragas\nGemini" as J
+collections "logs.jsonl" as L
+
+E -> E : Прочитать golden_questions.jsonl\nСоздать run_id
+note over E,B
+  В режиме gaps для gap=true ожидается отказ.
+  Индекс обновляется отдельно до запуска проверки.
+end note
+
+loop Каждый вопрос
+    E -> B : POST /api/v1/llm/query\nТолько вопрос
+    B -> B : Получить эмбеддинг Qwen3
+    B -> F : Поиск top-3 и чтение по ID
+    alt Индекс не загружен или нарушена структура чанка
+        B --> E : HTTP 500
+    else Поиск выполнен
+        F --> B : Чанки с ID и источниками
+        B -> S : Вопрос и контекст
+        alt Нарушение или ошибка проверки
+            B --> E : Текст блокировки
+        else Разрешено
+            B -> Y : Инструкции, контекст и вопрос
+            alt Ошибка генерации
+                B --> E : HTTP 500
+            else Генерация завершена
+                Y --> B : Ответ LLM
+                B --> E : Текст с возможными ссылками [ID]
+            end
+        end
+    end
+
+    alt Ошибка HTTP или таймаут
+        E -> E : api_error
+    else Пустой ответ или блокировка
+        E -> E : empty_response или blocked
+    else Есть текст для оценки
+        E -> E : Извлечь ID цитат, измерить длину
+        E -> J : Вопрос, ответ, эталон фактов или отказа
+        alt Ошибка оценщика или балл вне шкалы
+            E -> E : judge_error
+        else Оценка получена
+            J --> E : Балл 1–5 и обоснование
+            E -> E : passed при балле >= 4\nsuccess при passed и ожидаемом ответе
+        end
+    end
+    E -> L : Дописать результат, статус, run_id и mode
+end
+
+@enduml
